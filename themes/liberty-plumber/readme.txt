@@ -29,10 +29,14 @@ Liberty Plumber does not collect, store, or transmit personal data. Fonts come f
 
 = How do I set up the homepage? =
 
+New sites show the hero, the services, and your latest posts. This is the Blog Home template, which you can edit in Appearance > Editor > Templates. To use the full homepage layout instead:
+
 1. Create a page and choose the "Page (No Title / Pattern Ready)" template.
 2. Open the block inserter, go to Patterns, and choose "Liberty Plumber: Full Page Layouts".
 3. Insert "Full Plumbing Contractor Homepage Layout", replace the placeholder text, and publish.
 4. Go to Settings > Reading and set the page as your homepage.
+
+If you also choose a posts page, it uses the Blog Home template. Remove the hero and services there if you want a plain blog.
 
 = How do I change the menu, phone number, and hours? =
 

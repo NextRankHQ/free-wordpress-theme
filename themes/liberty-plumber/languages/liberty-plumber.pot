@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-31T11:24:48+00:00\n"
+"POT-Creation-Date: 2026-12-31T12:30:55+00:00\n"
 "Project-Id-Version: Liberty Plumber 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/liberty-plumber\n"
 "X-Domain: liberty-plumber\n"
@@ -604,6 +604,15 @@ msgstr ""
 
 #: patterns/hidden-blog-heading.php:21
 msgid "Maintenance advice, project stories, and updates from our team."
+msgstr ""
+
+#: patterns/hidden-latest-posts-heading.php:3
+msgctxt "Pattern title"
+msgid "Latest Posts Heading"
+msgstr ""
+
+#: patterns/hidden-latest-posts-heading.php:17
+msgid "Tips and news"
 msgstr ""
 
 #: patterns/hidden-post-footer.php:3
