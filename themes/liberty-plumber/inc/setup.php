@@ -64,7 +64,7 @@ function libertyplumber_register_pattern_categories(): void {
 	$categories = array(
 		'liberty-plumber-pages'      => array(
 			'label'       => __( 'Liberty Plumber: Full Page Layouts', 'liberty-plumber' ),
-			'description' => __( 'Complete 1-click plumbing contractor page layouts ready to customize.', 'liberty-plumber' ),
+			'description' => __( 'Complete plumbing contractor page layouts ready to customize.', 'liberty-plumber' ),
 		),
 		'liberty-plumber-heroes'     => array(
 			'label'       => __( 'Liberty Plumber: Heroes & Dispatch Banners', 'liberty-plumber' ),
@@ -149,7 +149,7 @@ add_action( 'init', 'libertyplumber_register_block_styles' );
  * @return void
  */
 function libertyplumber_comments_closed_notice(): void {
-	if ( get_comments_number() > 0 ) {
+	if ( is_single() && ! post_password_required() && get_comments_number() > 0 ) {
 		echo '<p class="no-comments has-slate-muted-color has-text-color has-small-font-size">' . esc_html__( 'Comments are closed.', 'liberty-plumber' ) . '</p>';
 	}
 }
@@ -163,7 +163,7 @@ add_action( 'comment_form_comments_closed', 'libertyplumber_comments_closed_noti
  * @return string
  */
 function libertyplumber_classic_multipage_links( string $block_content ): string {
-	if ( ! is_singular() || str_contains( $block_content, 'page-links' ) || str_contains( $block_content, 'post-nav-links' ) ) {
+	if ( ! is_singular() || post_password_required() || str_contains( $block_content, 'page-links' ) || str_contains( $block_content, 'post-nav-links' ) ) {
 		return $block_content;
 	}
 
@@ -178,72 +178,3 @@ function libertyplumber_classic_multipage_links( string $block_content ): string
 	return $block_content . $pagination;
 }
 add_filter( 'render_block_core/post-content', 'libertyplumber_classic_multipage_links' );
-
-/**
- * Extracts the normalized navigation route slug for built-in default pages.
- *
- * @return string
- */
-function libertyplumber_get_requested_nav_slug(): string {
-	global $wp;
-
-	$raw_path = isset( $wp->request ) ? (string) $wp->request : '';
-	if ( '' === $raw_path && isset( $_SERVER['REQUEST_URI'] ) ) {
-		$parsed_path = wp_parse_url( sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) ), PHP_URL_PATH );
-		$raw_path    = is_string( $parsed_path ) ? $parsed_path : '';
-	}
-
-	return sanitize_title( basename( trim( $raw_path, '/' ) ) );
-}
-
-/**
- * Resolves default header/footer navigation routes (/services/, /water-heaters/, /contact/, /emergency-plumbing/)
- * to their built-in block templates on fresh installs where those pages have not been created yet.
- *
- * @param array<int, string> $templates Candidate template filenames.
- * @return array<int, string>
- */
-function libertyplumber_default_nav_templates( array $templates ): array {
-	$request_slug = libertyplumber_get_requested_nav_slug();
-	$route_map    = array(
-		'services'           => 'page-services.html',
-		'water-heaters'      => 'page-water-heaters.html',
-		'contact'            => 'page-contact.html',
-		'emergency-plumbing' => 'page-emergency.html',
-	);
-
-	if ( isset( $route_map[ $request_slug ] ) ) {
-		status_header( 200 );
-		array_unshift( $templates, $route_map[ $request_slug ] );
-	}
-
-	return $templates;
-}
-add_filter( '404_template_hierarchy', 'libertyplumber_default_nav_templates' );
-
-/**
- * Sets clean document titles for the built-in default navigation routes on fresh installs.
- *
- * @param array<string, string> $title_parts Document title parts.
- * @return array<string, string>
- */
-function libertyplumber_default_nav_titles( array $title_parts ): array {
-	if ( ! is_404() ) {
-		return $title_parts;
-	}
-
-	$request_slug = libertyplumber_get_requested_nav_slug();
-	$title_map    = array(
-		'services'           => __( 'Plumbing & Drain Services', 'liberty-plumber' ),
-		'water-heaters'      => __( 'Water Heaters & Tankless Systems', 'liberty-plumber' ),
-		'contact'            => __( 'Contact & 24/7 Dispatch', 'liberty-plumber' ),
-		'emergency-plumbing' => __( '24/7 Emergency Plumbing', 'liberty-plumber' ),
-	);
-
-	if ( isset( $title_map[ $request_slug ] ) ) {
-		$title_parts['title'] = $title_map[ $request_slug ];
-	}
-
-	return $title_parts;
-}
-add_filter( 'document_title_parts', 'libertyplumber_default_nav_titles' );

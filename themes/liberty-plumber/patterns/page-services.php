@@ -18,8 +18,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"clamp(1.25rem, 4vw, 2.5rem)","right":"clamp(1.25rem, 4vw, 2.5rem)"},"margin":{"top":"0","bottom":"0"}},"border":{"bottom":{"color":"var:preset|color|border","width":"1px"}}},"backgroundColor":"linen","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-linen-background-color has-background" style="border-bottom-color:var(--wp--preset--color--border);border-bottom-width:1px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:clamp(1.25rem, 4vw, 2.5rem);padding-bottom:var(--wp--preset--spacing--70);padding-left:clamp(1.25rem, 4vw, 2.5rem)">
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"clamp(1.25rem, 4vw, 2.5rem)","right":"clamp(1.25rem, 4vw, 2.5rem)"},"margin":{"top":"0","bottom":"0"}},"border":{"bottom":{"color":"var:preset|color|hairline","width":"1px"}}},"backgroundColor":"linen","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-linen-background-color has-background" style="border-bottom-color:var(--wp--preset--color--hairline);border-bottom-width:1px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:clamp(1.25rem, 4vw, 2.5rem);padding-bottom:var(--wp--preset--spacing--70);padding-left:clamp(1.25rem, 4vw, 2.5rem)">
 	<!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"2.5rem","left":"3rem"}}}} -->
 	<div class="wp-block-columns alignwide are-vertically-aligned-center">
 		<!-- wp:column {"verticalAlignment":"center","width":"56%"} -->
@@ -39,7 +39,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"1.5rem"},"blockGap":"0.75rem"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
 			<div class="wp-block-buttons" style="margin-top:1.5rem">
 				<!-- wp:button {"backgroundColor":"copper","textColor":"surface"} -->
-				<div class="wp-block-button"><a class="wp-block-button__link has-surface-color has-copper-background-color has-text-color has-background wp-element-button" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Book a Service Visit', 'liberty-plumber' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link has-surface-color has-copper-background-color has-text-color has-background wp-element-button" href="#"><?php esc_html_e( 'Book a Service Visit', 'liberty-plumber' ); ?></a></div>
 				<!-- /wp:button -->
 
 				<!-- wp:button {"textColor":"navy","className":"is-style-outline"} -->
@@ -52,8 +52,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column {"verticalAlignment":"center","width":"44%"} -->
 		<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:44%">
-			<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"20px"}}} -->
-			<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/service-fleet.svg' ); ?>" alt="<?php esc_attr_e( 'Fully stocked commercial plumbing service truck', 'liberty-plumber' ); ?>" style="border-radius:20px"/></figure>
+			<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"8px"}}} -->
+			<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/service-fleet.svg' ); ?>" alt="<?php esc_attr_e( 'Fully stocked commercial plumbing service truck', 'liberty-plumber' ); ?>" style="border-radius:8px"/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->

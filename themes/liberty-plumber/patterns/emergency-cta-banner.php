@@ -33,14 +33,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<p class="has-slate-muted-color has-text-color"><?php esc_html_e( 'Call our dispatch desk directly or request a service window online. Our on-call technician is available 24/7 for active water leaks and main sewer backups.', 'liberty-plumber' ); ?></p>
 			<!-- /wp:paragraph -->
 
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.4rem","bottom":"1.4rem","left":"1.4rem","right":"1.4rem"},"margin":{"top":"1.5rem"}},"border":{"radius":"16px"}},"backgroundColor":"ivory","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-ivory-background-color has-background" style="border-radius:16px;margin-top:1.5rem;padding-top:1.4rem;padding-right:1.4rem;padding-bottom:1.4rem;padding-left:1.4rem">
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.4rem","bottom":"1.4rem","left":"1.4rem","right":"1.4rem"},"margin":{"top":"1.5rem"}},"border":{"radius":"8px"}},"backgroundColor":"ivory","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group has-ivory-background-color has-background" style="border-radius:8px;margin-top:1.5rem;padding-top:1.4rem;padding-right:1.4rem;padding-bottom:1.4rem;padding-left:1.4rem">
 				<!-- wp:paragraph {"fontSize":"small"} -->
 				<p class="has-small-font-size"><strong><?php esc_html_e( 'Shop & Dispatch:', 'liberty-plumber' ); ?></strong> <?php esc_html_e( '123 Street Name, Suite 100, City, State 00000', 'liberty-plumber' ); ?><br><strong><?php esc_html_e( 'Credentials:', 'liberty-plumber' ); ?></strong> <?php esc_html_e( 'Licensed, Bonded & Insured • License #000000', 'liberty-plumber' ); ?></p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:table {"hasFixedLayout":true,"className":"libertyplumber-hours-block libertyplumber-hours-block--light"} -->
-				<figure class="wp-block-table libertyplumber-hours-block libertyplumber-hours-block--light"><table class="has-fixed-layout"><tbody><tr><td><?php esc_html_e( 'Monday – Friday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '7:00 AM – 8:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Saturday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '8:00 AM – 5:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Sunday / After-Hours', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '24/7 Emergency Dispatch', 'liberty-plumber' ); ?></td></tr></tbody></table></figure>
+				<figure class="wp-block-table libertyplumber-hours-block libertyplumber-hours-block--light"><table class="has-fixed-layout"><tbody><tr><td><?php esc_html_e( 'Monday – Friday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '9:00 AM – 5:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Saturday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( 'By appointment', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Sunday / After-Hours', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '24/7 Emergency Dispatch', 'liberty-plumber' ); ?></td></tr></tbody></table></figure>
 				<!-- /wp:table -->
 			</div>
 			<!-- /wp:group -->

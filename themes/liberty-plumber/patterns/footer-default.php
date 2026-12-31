@@ -45,44 +45,38 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column {"width":"20%"} -->
 		<div class="wp-block-column" style="flex-basis:20%">
-			<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.05rem"}},"textColor":"surface"} -->
-			<h3 class="wp-block-heading has-surface-color has-text-color" style="font-size:1.05rem"><?php esc_html_e( 'Core Services', 'liberty-plumber' ); ?></h3>
+			<!-- wp:heading {"style":{"typography":{"fontSize":"1.05rem"}},"textColor":"surface"} -->
+			<h2 class="wp-block-heading has-surface-color has-text-color" style="font-size:1.05rem"><?php esc_html_e( 'Services', 'liberty-plumber' ); ?></h2>
 			<!-- /wp:heading -->
 
-			<!-- wp:navigation {"overlayMenu":"never","style":{"spacing":{"blockGap":"0.55rem"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Emergency Leak Repair', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/services/' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Drain & Hydro-Jetting', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/services/' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Tankless Water Heaters', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/water-heaters/' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Copper & PEX Repiping', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/services/' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Sewer Camera Inspection', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/services/' ) ); ?>"} /-->
+			<!-- wp:navigation {"overlayMenu":"never","ariaLabel":"<?php esc_attr_e( 'Services', 'liberty-plumber' ); ?>","style":{"spacing":{"blockGap":"0.55rem"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
+				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Emergency Repairs', 'liberty-plumber' ); ?>","url":"#"} /-->
+				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Drain Cleaning', 'liberty-plumber' ); ?>","url":"#"} /-->
+				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Water Heaters', 'liberty-plumber' ); ?>","url":"#"} /-->
+				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Repiping', 'liberty-plumber' ); ?>","url":"#"} /-->
+				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Sewer Lines', 'liberty-plumber' ); ?>","url":"#"} /-->
 			<!-- /wp:navigation -->
 		</div>
 		<!-- /wp:column -->
 
 		<!-- wp:column {"width":"20%"} -->
 		<div class="wp-block-column" style="flex-basis:20%">
-			<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.05rem"}},"textColor":"surface"} -->
-			<h3 class="wp-block-heading has-surface-color has-text-color" style="font-size:1.05rem"><?php esc_html_e( 'Quick Links', 'liberty-plumber' ); ?></h3>
+			<!-- wp:heading {"style":{"typography":{"fontSize":"1.05rem"}},"textColor":"surface"} -->
+			<h2 class="wp-block-heading has-surface-color has-text-color" style="font-size:1.05rem"><?php esc_html_e( 'Pages', 'liberty-plumber' ); ?></h2>
 			<!-- /wp:heading -->
 
-			<!-- wp:navigation {"overlayMenu":"never","style":{"spacing":{"blockGap":"0.55rem"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Home', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Plumbing Services', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/services/' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Water Heaters', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/water-heaters/' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Service Specials', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/#specials' ) ); ?>"} /-->
-				<!-- wp:navigation-link {"label":"<?php esc_attr_e( 'Contact Dispatch', 'liberty-plumber' ); ?>","url":"<?php echo esc_url( home_url( '/contact/' ) ); ?>"} /-->
-			<!-- /wp:navigation -->
+			<!-- wp:page-list {"className":"libertyplumber-footer-pages"} /-->
 		</div>
 		<!-- /wp:column -->
 
 		<!-- wp:column {"width":"26%"} -->
 		<div class="wp-block-column" style="flex-basis:26%">
-			<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.05rem"}},"textColor":"surface"} -->
-			<h3 class="wp-block-heading has-surface-color has-text-color" style="font-size:1.05rem"><?php esc_html_e( 'Dispatch Hours', 'liberty-plumber' ); ?></h3>
+			<!-- wp:heading {"style":{"typography":{"fontSize":"1.05rem"}},"textColor":"surface"} -->
+			<h2 class="wp-block-heading has-surface-color has-text-color" style="font-size:1.05rem"><?php esc_html_e( 'Hours', 'liberty-plumber' ); ?></h2>
 			<!-- /wp:heading -->
 
 			<!-- wp:table {"hasFixedLayout":true,"className":"libertyplumber-hours-block"} -->
-			<figure class="wp-block-table libertyplumber-hours-block"><table class="has-fixed-layout"><tbody><tr><td><?php esc_html_e( 'Monday – Friday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '7:00 AM – 8:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Saturday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '8:00 AM – 5:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Emergency Service', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '24/7 On-Call', 'liberty-plumber' ); ?></td></tr></tbody></table></figure>
+			<figure class="wp-block-table libertyplumber-hours-block"><table class="has-fixed-layout"><tbody><tr><td><?php esc_html_e( 'Monday – Friday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '9:00 AM – 5:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Saturday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( 'By appointment', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Emergency Service', 'liberty-plumber' ); ?></td><td><?php esc_html_e( 'On call', 'liberty-plumber' ); ?></td></tr></tbody></table></figure>
 			<!-- /wp:table -->
 
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"1rem"}}},"fontSize":"xs"} -->
@@ -93,12 +87,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	</div>
 	<!-- /wp:columns -->
 
-	<!-- wp:separator {"align":"wide","style":{"spacing":{"margin":{"top":"3rem","bottom":"1.75rem"}}},"backgroundColor":"slate-muted"} -->
-	<hr class="wp-block-separator alignwide has-text-color has-slate-muted-color has-alpha-channel-opacity has-slate-muted-background-color has-background" style="margin-top:3rem;margin-bottom:1.75rem"/>
-	<!-- /wp:separator -->
-
-	<!-- wp:group {"align":"wide","fontSize":"xs","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
-	<div class="wp-block-group alignwide has-xs-font-size">
+	<!-- wp:group {"align":"wide","className":"libertyplumber-footer-legal","style":{"spacing":{"margin":{"top":"3rem"},"padding":{"top":"1.5rem"}}},"fontSize":"xs","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+	<div class="wp-block-group alignwide libertyplumber-footer-legal has-xs-font-size" style="margin-top:3rem;padding-top:1.5rem">
 		<!-- wp:group {"style":{"spacing":{"blockGap":"0.35rem"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
 		<div class="wp-block-group">
 			<!-- wp:paragraph -->
@@ -116,9 +106,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 			<?php
 			printf(
 				/* translators: 1: WordPress.org link, 2: Theme author link. */
-				esc_html__( 'Powered by %1$s • Liberty Plumbing Theme by %2$s', 'liberty-plumber' ),
+				esc_html__( 'Powered by %1$s • Liberty Plumber by %2$s', 'liberty-plumber' ),
 				'<a href="' . esc_url( __( 'https://wordpress.org/', 'liberty-plumber' ) ) . '" rel="nofollow">WordPress</a>',
-				'<a href="https://nextrankhq.com/" rel="nofollow">NextRankHQ.com</a>'
+				'<a href="https://nextrankhq.com" rel="nofollow">NextRankHQ</a>'
 			);
 			?>
 		</p>

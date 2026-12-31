@@ -15,7 +15,7 @@ All themes live inside the [`themes/`](./themes) directory and are built to pass
 | Theme | Directory | Niche / Industry | WP / PHP Requirements | Download `.zip` & Live Demo |
 | :--- | :--- | :--- | :--- | :--- |
 | **Carehaven** | [`themes/carehaven`](./themes/carehaven) | Dental Clinics, Orthodontists, Medical Practices & Healthcare Providers | WordPress `6.8+` (Tested up to `7.1`) • PHP `8.0+` | **[View & Download ZIP](https://nextrankhq.com/free-wordpress-themes)** |
-| **Liberty Plumber** | [`themes/liberty-plumber`](./themes/liberty-plumber) | Plumbing Contractors, 24/7 Emergency Dispatch, Drain Cleaning, Tankless Water Heaters & Repiping | WordPress `6.8+` (Tested up to `7.1`) • PHP `8.0+` | **[View & Download ZIP](https://nextrankhq.com/free-wordpress-themes)** |
+| **Liberty Plumber** | [`themes/liberty-plumber`](./themes/liberty-plumber) | Plumbing Contractors, 24/7 Emergency Dispatch, Drain Cleaning, Tankless Water Heaters & Repiping | WordPress `6.8+` (Tested up to `7.2`) • PHP `8.0+` | **[View & Download ZIP](https://nextrankhq.com/free-wordpress-themes)** |
 | **ClimateCraft** | [`themes/climatecraft`](./themes/climatecraft) | HVAC Contractors, Heating & Cooling, Inverter Heat Pumps, Gas Furnaces & Indoor Air Quality | WordPress `6.8+` (Tested up to `7.1`) • PHP `8.0+` | **[View & Download ZIP](https://nextrankhq.com/free-wordpress-themes)** |
 
 ---

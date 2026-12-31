@@ -43,8 +43,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:44%">
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.5rem","bottom":"1.75rem","left":"1.5rem","right":"1.5rem"}}},"className":"is-style-libertyplumber-card","layout":{"type":"constrained"}} -->
 			<div class="wp-block-group is-style-libertyplumber-card" style="padding-top:1.5rem;padding-right:1.5rem;padding-bottom:1.75rem;padding-left:1.5rem">
-				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"14px"}}} -->
-				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/service-fleet.svg' ); ?>" alt="<?php esc_attr_e( 'Stocked plumbing service truck ready for same-day water heater installation', 'liberty-plumber' ); ?>" style="border-radius:14px"/></figure>
+				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"8px"}}} -->
+				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/service-fleet.svg' ); ?>" alt="<?php esc_attr_e( 'Stocked plumbing service truck ready for same-day water heater installation', 'liberty-plumber' ); ?>" style="border-radius:8px"/></figure>
 				<!-- /wp:image -->
 
 				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"1.15rem","bottom":"0.45rem"}}}} -->

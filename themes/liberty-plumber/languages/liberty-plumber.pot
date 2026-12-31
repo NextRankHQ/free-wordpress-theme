@@ -2,17 +2,120 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-31T11:24:48+00:00\n"
 "Project-Id-Version: Liberty Plumber 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/liberty-plumber\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-15T11:10:00+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: liberty-plumber\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Liberty Plumber"
+msgstr ""
+
+#. Description of the theme
+#: style.css:5
+msgid "Full Site Editing block theme for residential and commercial plumbing, drain cleaning, and water heater service contractors."
+msgstr ""
+
+#. Author of the theme
+#: style.css:3
+msgid "NextRankHQ"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:4
+msgid "https://nextrankhq.com"
+msgstr ""
+
+#: inc/setup.php:66
+msgid "Liberty Plumber: Full Page Layouts"
+msgstr ""
+
+#: inc/setup.php:67
+msgid "Complete plumbing contractor page layouts ready to customize."
+msgstr ""
+
+#: inc/setup.php:70
+msgid "Liberty Plumber: Heroes & Dispatch Banners"
+msgstr ""
+
+#: inc/setup.php:71
+msgid "High-trust plumbing hero sections and 24/7 emergency dispatch callouts."
+msgstr ""
+
+#: inc/setup.php:74
+msgid "Liberty Plumber: Services, Techs & Projects"
+msgstr ""
+
+#: inc/setup.php:75
+msgid "Plumbing service grids, technician profiles, and before/after repipe comparisons."
+msgstr ""
+
+#: inc/setup.php:78
+msgid "Liberty Plumber: Coupons, Membership & Booking"
+msgstr ""
+
+#: inc/setup.php:79
+msgid "Service specials, water heater comparisons, membership plans, FAQs, and dispatch CTAs."
+msgstr ""
+
+#: inc/setup.php:99
+msgid "Service Card"
+msgstr ""
+
+#: inc/setup.php:107
+msgid "Interactive Lift Card"
+msgstr ""
+
+#: inc/setup.php:115
+msgid "Dashed Coupon Card"
+msgstr ""
+
+#: inc/setup.php:123
+msgid "Plumbing Checkmarks"
+msgstr ""
+
+#: inc/setup.php:131
+msgid "Soft Copper Pill"
+msgstr ""
+
+#: inc/setup.php:139
+msgid "Plumbing FAQ Card"
+msgstr ""
+
+#: inc/setup.php:153
+msgid "Comments are closed."
+msgstr ""
+
+#: inc/setup.php:172
+msgid "Content pages"
+msgstr ""
+
+#: inc/setup.php:172
+msgid "Pages:"
+msgstr ""
+
+#: patterns/comments.php:3
+msgctxt "Pattern title"
+msgid "Comments Section"
+msgstr ""
+
+#: patterns/coupons-specials.php:3
+msgctxt "Pattern title"
+msgid "Seasonal Plumbing & Drain Service Specials"
+msgstr ""
+
+#: patterns/coupons-specials.php:7
+msgctxt "Pattern description"
+msgid "Three dashed-border printable coupon cards for drain clearing, tankless water heaters, and plumbing repairs."
+msgstr ""
 
 #: patterns/coupons-specials.php:23
 msgid "Web-Only Homeowner Specials"
@@ -72,6 +175,16 @@ msgstr ""
 
 #: patterns/coupons-specials.php:104
 msgid "Claim $250 Tankless Offer"
+msgstr ""
+
+#: patterns/dispatch-process.php:3
+msgctxt "Pattern title"
+msgid "4-Step Plumbing Dispatch & Upfront Estimate Process"
+msgstr ""
+
+#: patterns/dispatch-process.php:7
+msgctxt "Pattern description"
+msgid "Clear 4-step walkthrough showing homeowners how dispatch, diagnostics, upfront written pricing, and cleanup work."
 msgstr ""
 
 #: patterns/dispatch-process.php:23
@@ -134,6 +247,16 @@ msgstr ""
 msgid "Most repairs are completed on the spot from our stocked van, followed by pressure testing and a spotless work area."
 msgstr ""
 
+#: patterns/emergency-cta-banner.php:3
+msgctxt "Pattern title"
+msgid "Dispatch Scheduling & Service Hours Split Section"
+msgstr ""
+
+#: patterns/emergency-cta-banner.php:7
+msgctxt "Pattern description"
+msgid "High-converting plumbing dispatch location, service hours, and estimate scheduling card built with 100% core blocks."
+msgstr ""
+
 #: patterns/emergency-cta-banner.php:25
 msgid "Schedule Service or Emergency Dispatch"
 msgstr ""
@@ -163,27 +286,27 @@ msgid "Licensed, Bonded & Insured • License #000000"
 msgstr ""
 
 #: patterns/emergency-cta-banner.php:43
-#: patterns/footer-default.php:85
+#: patterns/footer-default.php:79
 #: patterns/page-contact.php:144
 msgid "Monday – Friday"
 msgstr ""
 
 #: patterns/emergency-cta-banner.php:43
-#: patterns/footer-default.php:85
+#: patterns/footer-default.php:79
 #: patterns/page-contact.php:144
-msgid "7:00 AM – 8:00 PM"
+msgid "9:00 AM – 5:00 PM"
 msgstr ""
 
 #: patterns/emergency-cta-banner.php:43
-#: patterns/footer-default.php:85
+#: patterns/footer-default.php:79
 #: patterns/page-contact.php:144
 msgid "Saturday"
 msgstr ""
 
 #: patterns/emergency-cta-banner.php:43
-#: patterns/footer-default.php:85
+#: patterns/footer-default.php:79
 #: patterns/page-contact.php:144
-msgid "8:00 AM – 5:00 PM"
+msgid "By appointment"
 msgstr ""
 
 #: patterns/emergency-cta-banner.php:43
@@ -223,10 +346,21 @@ msgid "Request Service Online"
 msgstr ""
 
 #: patterns/emergency-cta-banner.php:83
+#: patterns/header-default.php:27
 #: patterns/header-minimal-default.php:27
-#: patterns/hero-dispatch.php:43
+#: patterns/hero-dispatch.php:39
 #: patterns/page-services.php:46
 msgid "Call (000) 000-0000"
+msgstr ""
+
+#: patterns/faq-accordion.php:3
+msgctxt "Pattern title"
+msgid "Plumbing & Pricing FAQ Accordion"
+msgstr ""
+
+#: patterns/faq-accordion.php:7
+msgctxt "Pattern description"
+msgid "Native WordPress core/details accessible FAQ accordion covering upfront pricing, emergency shutoffs, permits, and payment options."
 msgstr ""
 
 #: patterns/faq-accordion.php:23
@@ -269,6 +403,11 @@ msgstr ""
 msgid "Yes. We accept all major credit and debit cards and can walk you through flexible monthly payment plans for tankless water heater conversions, trenchless sewer repairs, and whole-house copper or PEX repiping."
 msgstr ""
 
+#: patterns/footer-default.php:3
+msgctxt "Pattern title"
+msgid "Plumbing Footer with Dispatch Hours & Social Links"
+msgstr ""
+
 #: patterns/footer-default.php:27
 msgid "Residential and commercial plumbing, hydro-jetting drain cleaning, tankless water heaters, and whole-home copper or PEX repiping backed by upfront written estimates."
 msgstr ""
@@ -288,79 +427,67 @@ msgid "(000) 000-0000"
 msgstr ""
 
 #: patterns/footer-default.php:49
-msgid "Core Services"
+#: patterns/footer-default.php:52
+msgid "Services"
 msgstr ""
 
 #: patterns/footer-default.php:53
-msgid "Emergency Leak Repair"
+msgid "Emergency Repairs"
 msgstr ""
 
 #: patterns/footer-default.php:54
-msgid "Drain & Hydro-Jetting"
+msgid "Drain Cleaning"
 msgstr ""
 
 #: patterns/footer-default.php:55
-msgid "Tankless Water Heaters"
-msgstr ""
-
-#: patterns/footer-default.php:56
-msgid "Copper & PEX Repiping"
-msgstr ""
-
-#: patterns/footer-default.php:57
-msgid "Sewer Camera Inspection"
-msgstr ""
-
-#: patterns/footer-default.php:65
-msgid "Quick Links"
-msgstr ""
-
-#: patterns/footer-default.php:69
-msgid "Home"
-msgstr ""
-
-#: patterns/footer-default.php:70
-msgid "Plumbing Services"
-msgstr ""
-
-#: patterns/footer-default.php:71
 msgid "Water Heaters"
 msgstr ""
 
-#: patterns/footer-default.php:72
-msgid "Service Specials"
+#: patterns/footer-default.php:56
+msgid "Repiping"
 msgstr ""
 
-#: patterns/footer-default.php:73
-msgid "Contact Dispatch"
+#: patterns/footer-default.php:57
+msgid "Sewer Lines"
 msgstr ""
 
-#: patterns/footer-default.php:81
-msgid "Dispatch Hours"
+#: patterns/footer-default.php:65
+msgid "Pages"
 msgstr ""
 
-#: patterns/footer-default.php:85
+#: patterns/footer-default.php:75
+msgid "Hours"
+msgstr ""
+
+#: patterns/footer-default.php:79
 msgid "Emergency Service"
 msgstr ""
 
-#: patterns/footer-default.php:85
-msgid "24/7 On-Call"
+#: patterns/footer-default.php:79
+msgid "On call"
 msgstr ""
 
-#: patterns/footer-default.php:89
+#: patterns/footer-default.php:83
 msgid "Update address, license number, phone number, and dispatch hours in the Site Editor."
 msgstr ""
 
-#: patterns/footer-default.php:109
+#: patterns/footer-default.php:99
 msgid "• All rights reserved."
 msgstr ""
 
-#: patterns/footer-default.php:119
-msgid "Powered by %1$s • Liberty Plumbing Theme by %2$s"
+#. translators: 1: WordPress.org link, 2: Theme author link.
+#: patterns/footer-default.php:109
+#, php-format
+msgid "Powered by %1$s • Liberty Plumber by %2$s"
 msgstr ""
 
-#: patterns/footer-default.php:120
+#: patterns/footer-default.php:110
 msgid "https://wordpress.org/"
+msgstr ""
+
+#: patterns/header-default.php:3
+msgctxt "Pattern title"
+msgid "Plumbing Header with Dispatch Bar"
 msgstr ""
 
 #: patterns/header-default.php:23
@@ -368,84 +495,71 @@ msgid "123 Street Name, Suite 100, City, State 00000 • License #000000"
 msgstr ""
 
 #: patterns/header-default.php:27
-msgid "Mon – Sat: 7:00 AM – 8:00 PM"
-msgstr ""
-
-#: patterns/header-default.php:27
-msgid "24/7 Dispatch: (000) 000-0000"
-msgstr ""
-
-#: patterns/header-default.php:46
-msgctxt "navigation link"
-msgid "Home"
-msgstr ""
-
-#: patterns/header-default.php:47
-msgctxt "navigation link"
-msgid "Services"
-msgstr ""
-
-#: patterns/header-default.php:48
-msgctxt "navigation link"
-msgid "Water Heaters"
-msgstr ""
-
-#: patterns/header-default.php:49
-msgctxt "navigation link"
-msgid "Specials"
+msgid "Mon – Fri: 9:00 AM – 5:00 PM"
 msgstr ""
 
 #: patterns/header-default.php:50
-msgctxt "navigation link"
-msgid "Contact"
-msgstr ""
-
-#: patterns/header-default.php:56
 msgid "Schedule Service"
 msgstr ""
 
+#: patterns/header-minimal-default.php:3
+msgctxt "Pattern title"
+msgid "Minimal Funnel Header"
+msgstr ""
+
+#: patterns/hero-dispatch.php:3
+msgctxt "Pattern title"
+msgid "Plumbing Hero with Upfront Pricing & Tankless Illustration"
+msgstr ""
+
+#: patterns/hero-dispatch.php:7
+msgctxt "Pattern description"
+msgid "Dark plumbing contractor hero with two calls to action, an installation illustration, and a three-column facts row."
+msgstr ""
+
 #: patterns/hero-dispatch.php:25
-msgid "Licensed & Insured • Residential & Commercial Plumbing"
+msgid "Plumbing repairs, priced in writing before we start."
 msgstr ""
 
 #: patterns/hero-dispatch.php:29
-msgid "Fast, honest plumbing repairs backed by upfront written estimates."
+msgid "Burst pipes, blocked drains, water heaters, and whole-home repiping. You see every option and its price before any work begins."
 msgstr ""
 
-#: patterns/hero-dispatch.php:33
-msgid "From emergency burst pipes and hydro-jetting drain clearing to condensing tankless water heaters and whole-home copper repiping—our licensed technicians review every option and flat-rate price in writing before work begins."
+#: patterns/hero-dispatch.php:35
+msgid "Request an estimate"
 msgstr ""
 
-#: patterns/hero-dispatch.php:39
-msgid "Request Service Estimate"
+#: patterns/hero-dispatch.php:49
+msgid "Illustration of a tankless water heater connected to a copper manifold"
 msgstr ""
 
-#: patterns/hero-dispatch.php:50
-msgid "Upfront flat-rate pricing"
+#: patterns/hero-dispatch.php:61
+msgid "Flat-rate pricing"
 msgstr ""
 
-#: patterns/hero-dispatch.php:50
-msgid "written estimate approved before any wrench turns"
+#: patterns/hero-dispatch.php:61
+msgid "You approve the estimate before work begins."
 msgstr ""
 
-#: patterns/hero-dispatch.php:52
-msgid "Fully stocked service trucks"
+#: patterns/hero-dispatch.php:69
+msgid "Stocked trucks"
 msgstr ""
 
-#: patterns/hero-dispatch.php:52
-msgid "equipped for single-visit drain, valve, and heater repairs"
+#: patterns/hero-dispatch.php:69
+msgid "Parts on board for common drain, valve, and heater repairs."
 msgstr ""
 
-#: patterns/hero-dispatch.php:54
-msgid "Respectful property protection"
+#: patterns/hero-dispatch.php:77
+msgid "Clean work areas"
 msgstr ""
 
-#: patterns/hero-dispatch.php:54
-msgid "shoe covers, drop cloths, and spotless workspace cleanup"
+#: patterns/hero-dispatch.php:77
+msgid "Shoe covers, drop cloths, and a full cleanup."
 msgstr ""
 
-#: patterns/hero-dispatch.php:63
-msgid "Modern tankless water heater and copper manifold installation"
+#: patterns/hidden-404.php:3
+msgctxt "Pattern title"
+msgid "404 Not Found Content"
 msgstr ""
 
 #: patterns/hidden-404.php:17
@@ -477,6 +591,82 @@ msgstr ""
 
 #: patterns/hidden-404.php:33
 msgid "Return to Homepage"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php:3
+msgctxt "Pattern title"
+msgid "Blog Heading"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php:17
+msgid "Plumbing tips and company news"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php:21
+msgid "Maintenance advice, project stories, and updates from our team."
+msgstr ""
+
+#: patterns/hidden-post-footer.php:3
+msgctxt "Pattern title"
+msgid "Post Tags & Navigation"
+msgstr ""
+
+#: patterns/hidden-post-footer.php:16
+msgid "Topics:"
+msgstr ""
+
+#: patterns/hidden-post-footer.php:18
+#: patterns/hidden-post-footer.php:19
+msgid "Post navigation"
+msgstr ""
+
+#: patterns/hidden-posts-grid.php:3
+msgctxt "Pattern title"
+msgid "Posts Grid"
+msgstr ""
+
+#: patterns/hidden-posts-grid.php:24
+msgid "Read more"
+msgstr ""
+
+#: patterns/hidden-posts-grid.php:32
+msgid "Nothing has been published here yet."
+msgstr ""
+
+#: patterns/hidden-search-form.php:3
+msgctxt "Pattern title"
+msgid "Search Form"
+msgstr ""
+
+#: patterns/hidden-search-form.php:16
+msgid "Search this site"
+msgstr ""
+
+#: patterns/hidden-search-form.php:16
+msgid "Search services or plumbing topics…"
+msgstr ""
+
+#: patterns/hidden-search-form.php:16
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-search-results.php:3
+msgctxt "Pattern title"
+msgid "Search Results"
+msgstr ""
+
+#: patterns/hidden-search-results.php:30
+msgid "No matching results were found. Please try a different search term."
+msgstr ""
+
+#: patterns/membership-plan.php:3
+msgctxt "Pattern title"
+msgid "Home Plumbing & Drain Maintenance Plans"
+msgstr ""
+
+#: patterns/membership-plan.php:7
+msgctxt "Pattern description"
+msgid "Three preventive plumbing maintenance membership tiers covering annual inspections, water heater flushing, and repair discounts."
 msgstr ""
 
 #: patterns/membership-plan.php:23
@@ -611,6 +801,16 @@ msgstr ""
 msgid "hydro-jetting & emergency repairs"
 msgstr ""
 
+#: patterns/page-contact.php:3
+msgctxt "Pattern title"
+msgid "Contact & 24/7 Plumbing Dispatch Page Layout"
+msgstr ""
+
+#: patterns/page-contact.php:10
+msgctxt "Pattern description"
+msgid "Complete Contact Us and 24/7 Plumbing Dispatch page with hero banner, direct contact and office cards, dispatch hours, booking callout, 4-step dispatch process, and FAQs."
+msgstr ""
+
 #: patterns/page-contact.php:28
 msgid "24/7 Live Dispatch & Same-Day Scheduling"
 msgstr ""
@@ -648,7 +848,7 @@ msgid "Live 24/7 emergency dispatch desk"
 msgstr ""
 
 #: patterns/page-contact.php:91
-msgid "SMS technician tracking & arrival alerts"
+msgid "Text alerts before arrival"
 msgstr ""
 
 #: patterns/page-contact.php:105
@@ -672,7 +872,7 @@ msgid "State Master Plumber License #000000"
 msgstr ""
 
 #: patterns/page-contact.php:122
-msgid "Fully Bonded & $2M General Liability Insured"
+msgid "Bonded and insured"
 msgstr ""
 
 #: patterns/page-contact.php:136
@@ -695,6 +895,36 @@ msgstr ""
 msgid "Same-day 2-hour arrival windows available across all residential and commercial service zones."
 msgstr ""
 
+#: patterns/page-emergency.php:3
+msgctxt "Pattern title"
+msgid "Emergency Plumbing & Water Heater Funnel Layout"
+msgstr ""
+
+#: patterns/page-emergency.php:10
+msgctxt "Pattern description"
+msgid "High-conversion landing page layout with hero, credentials bar, 4-step dispatch process, water heater comparison, technician profiles, FAQs, and dispatch scheduling."
+msgstr ""
+
+#: patterns/page-home.php:3
+msgctxt "Pattern title"
+msgid "Full Plumbing Contractor Homepage Layout"
+msgstr ""
+
+#: patterns/page-home.php:10
+msgctxt "Pattern description"
+msgid "Complete plumbing contractor homepage with hero, credentials bar, services grid, 4-step dispatch process, technician profiles, before/after repipe slider, water heater comparison, coupons, membership plans, testimonials, FAQs, and scheduling CTA."
+msgstr ""
+
+#: patterns/page-services.php:3
+msgctxt "Pattern title"
+msgid "Plumbing Services & Repipe Showcase Page Layout"
+msgstr ""
+
+#: patterns/page-services.php:10
+msgctxt "Pattern description"
+msgid "Complete interior services directory page with hero banner, service cards, interactive before/after repipe & tankless project comparisons, water heater guide, coupons, and booking CTA."
+msgstr ""
+
 #: patterns/page-services.php:28
 msgid "Residential & Commercial Plumbing Directory"
 msgstr ""
@@ -713,6 +943,16 @@ msgstr ""
 
 #: patterns/page-services.php:56
 msgid "Fully stocked commercial plumbing service truck"
+msgstr ""
+
+#: patterns/repipe-before-after.php:3
+msgctxt "Pattern title"
+msgid "Interactive Before & After Repipe & Tankless Cases"
+msgstr ""
+
+#: patterns/repipe-before-after.php:7
+msgctxt "Pattern description"
+msgid "Touch, mouse, and keyboard accessible before-and-after plumbing project comparisons."
 msgstr ""
 
 #: patterns/repipe-before-after.php:23
@@ -801,6 +1041,16 @@ msgstr ""
 
 #: patterns/repipe-before-after.php:85
 msgid "Hauled away leaking 50-gallon tank and installed a 199,000 BTU wall-hung unit with service flush valves."
+msgstr ""
+
+#: patterns/services-grid.php:3
+msgctxt "Pattern title"
+msgid "Comprehensive Plumbing & Drain Services Grid"
+msgstr ""
+
+#: patterns/services-grid.php:7
+msgctxt "Pattern description"
+msgid "Six interactive plumbing service cards covering emergency leaks, hydro-jetting, tankless water heaters, sewer camera inspection, copper/PEX repiping, and gas lines."
 msgstr ""
 
 #: patterns/services-grid.php:23
@@ -911,6 +1161,16 @@ msgstr ""
 msgid "Book Fixture Upgrade →"
 msgstr ""
 
+#: patterns/technician-profiles.php:3
+msgctxt "Pattern title"
+msgid "Meet Our Lead Plumbing Technicians"
+msgstr ""
+
+#: patterns/technician-profiles.php:7
+msgctxt "Pattern description"
+msgid "Three licensed plumber bio cards with placeholder names, certifications, and specialties."
+msgstr ""
+
 #: patterns/technician-profiles.php:25
 msgid "Field Leadership"
 msgstr ""
@@ -971,6 +1231,16 @@ msgstr ""
 msgid "Leads fiber-optic sewer camera inspections, 4,000 PSI hydro-jetting, trenchless spot repairs, and backflow prevention testing."
 msgstr ""
 
+#: patterns/testimonials-grid.php:3
+msgctxt "Pattern title"
+msgid "Homeowner Testimonials"
+msgstr ""
+
+#: patterns/testimonials-grid.php:7
+msgctxt "Pattern description"
+msgid "Three sample homeowner testimonial cards with placeholder quotes and attributions."
+msgstr ""
+
 #: patterns/testimonials-grid.php:23
 msgid "Homeowner Testimonials"
 msgstr ""
@@ -1015,6 +1285,16 @@ msgstr ""
 msgid "Main Sewer Camera & Hydro-Jetting"
 msgstr ""
 
+#: patterns/trust-credentials-bar.php:3
+msgctxt "Pattern title"
+msgid "Licensing, Warranty & Financing Bar"
+msgstr ""
+
+#: patterns/trust-credentials-bar.php:7
+msgctxt "Pattern description"
+msgid "Contractor licensing, code compliance, warranty, and homeowner payment option pills."
+msgstr ""
+
 #: patterns/trust-credentials-bar.php:23
 msgid "LICENSED, BONDED & CODE-COMPLIANT"
 msgstr ""
@@ -1057,6 +1337,16 @@ msgstr ""
 
 #: patterns/trust-credentials-bar.php:50
 msgid "with annual 65-point inspection included."
+msgstr ""
+
+#: patterns/water-heater-comparison.php:3
+msgctxt "Pattern title"
+msgid "Tank vs. Tankless Water Heater Comparison & Service Fleet"
+msgstr ""
+
+#: patterns/water-heater-comparison.php:7
+msgctxt "Pattern description"
+msgid "Side-by-side comparison table of standard atmospheric tank vs. condensing tankless water heaters paired with a stocked service truck illustration."
 msgstr ""
 
 #: patterns/water-heater-comparison.php:25
@@ -1143,87 +1433,287 @@ msgstr ""
 msgid "Our service vehicles stock commercial-grade brass ball valves, thermal expansion tanks, stainless gas flex connectors, and condensate neutralizers for single-day completion."
 msgstr ""
 
-#: inc/setup.php:66
-msgid "Liberty Plumber: Full Page Layouts"
+#: theme.json
+msgctxt "Color name"
+msgid "Cool Slate Canvas (Background)"
 msgstr ""
 
-#: inc/setup.php:67
-msgid "Complete 1-click plumbing contractor page layouts ready to customize."
+#: theme.json
+#: styles/commercial-steel.json
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Pure Surface (Card)"
 msgstr ""
 
-#: inc/setup.php:70
-msgid "Liberty Plumber: Heroes & Dispatch Banners"
+#: theme.json
+msgctxt "Color name"
+msgid "Soft Hydro Tint (Section Alt)"
 msgstr ""
 
-#: inc/setup.php:71
-msgid "High-trust plumbing hero sections and 24/7 emergency dispatch callouts."
+#: theme.json
+msgctxt "Color name"
+msgid "Soft Copper Tint"
 msgstr ""
 
-#: inc/setup.php:74
-msgid "Liberty Plumber: Services, Techs & Projects"
+#: theme.json
+msgctxt "Color name"
+msgid "Deep Liberty Navy (Headings)"
 msgstr ""
 
-#: inc/setup.php:75
-msgid "Plumbing service grids, technician profiles, and before/after repipe comparisons."
+#: theme.json
+msgctxt "Color name"
+msgid "Deep Slate Ink (Body)"
 msgstr ""
 
-#: inc/setup.php:78
-msgid "Liberty Plumber: Coupons, Membership & Booking"
+#: theme.json
+msgctxt "Color name"
+msgid "Muted Slate"
 msgstr ""
 
-#: inc/setup.php:79
-msgid "Service specials, water heater comparisons, membership plans, FAQs, and dispatch CTAs."
+#: theme.json
+msgctxt "Color name"
+msgid "Safety Copper (Primary CTA)"
 msgstr ""
 
-#: inc/setup.php:99
-msgid "Service Card"
+#: theme.json
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Deep Copper (Hover)"
 msgstr ""
 
-#: inc/setup.php:107
-msgid "Interactive Lift Card"
+#: theme.json
+msgctxt "Color name"
+msgid "Emergency Dispatch Red"
 msgstr ""
 
-#: inc/setup.php:115
-msgid "Dashed Coupon Card"
+#: theme.json
+#: styles/commercial-steel.json
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Hairline Border"
 msgstr ""
 
-#: inc/setup.php:123
-msgid "Plumbing Checkmarks"
+#: theme.json
+msgctxt "Font family name"
+msgid "Industrial Geometric Sans"
 msgstr ""
 
-#: inc/setup.php:131
-msgid "Soft Copper Pill"
+#: theme.json
+msgctxt "Font family name"
+msgid "Clean Readable Sans"
 msgstr ""
 
-#: inc/setup.php:139
-msgid "Plumbing FAQ Card"
+#: theme.json
+msgctxt "Font family name"
+msgid "Dispatch Monospace"
 msgstr ""
 
-#: inc/setup.php:153
-msgid "Comments are closed."
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
 msgstr ""
 
-#: inc/setup.php:172
-msgid "Content pages"
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
 msgstr ""
 
-#: inc/setup.php:172
-msgid "Pages:"
+#: theme.json
+msgctxt "Font size name"
+msgid "Base"
 msgstr ""
 
-#: inc/setup.php:237
-msgid "Plumbing & Drain Services"
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
 msgstr ""
 
-#: inc/setup.php:238
-msgid "Water Heaters & Tankless Systems"
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large (H3)"
 msgstr ""
 
-#: inc/setup.php:239
-msgid "Contact & 24/7 Dispatch"
+#: theme.json
+msgctxt "Font size name"
+msgid "2XL Section Heading (H2)"
 msgstr ""
 
-#: inc/setup.php:240
-msgid "24/7 Emergency Plumbing"
+#: theme.json
+msgctxt "Font size name"
+msgid "Display Hero (H1)"
 msgstr ""
 
+#: theme.json
+msgctxt "Space size name"
+msgid "2XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2XL Section"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft Service Card"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Elevated Hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Plumbing Header with Emergency Dispatch Bar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Minimal Funnel Header (Logo & Phone Only)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Plumbing Footer with Hours & Social Links"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page (No Title / Pattern Ready)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full-Width Pattern Canvas"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank Canvas (No Header or Footer)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Landing Page (Minimal Header)"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Style variation name"
+msgid "Commercial Industrial Steel"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Crisp Steel White (Canvas)"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Cool Mist (Section Alt)"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Soft Cobalt Tint"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Midnight Steel (Headings)"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Slate Ink (Body)"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Muted Cool Gray"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Cobalt Hydro (Primary CTA)"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Deep Cobalt (Hover)"
+msgstr ""
+
+#: styles/commercial-steel.json
+msgctxt "Color name"
+msgid "Emergency Alert Red"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Style variation name"
+msgid "Warm Copper & Brass"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Warm Alabaster (Canvas)"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Warm Sand (Section Alt)"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Soft Brass Tint"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Cast Iron Charcoal (Headings)"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Warm Graphite (Body)"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Muted Stone"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Burnished Copper (Primary CTA)"
+msgstr ""
+
+#: styles/copper-craft.json
+msgctxt "Color name"
+msgid "Emergency Crimson"
+msgstr ""

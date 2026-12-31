@@ -1,56 +1,67 @@
 === Liberty Plumber ===
 Contributors: nextrankhq
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
 Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: full-site-editing, block-patterns, block-styles, style-variations, custom-colors, custom-logo, custom-menu, editor-style, featured-images, wide-blocks, threaded-comments, translation-ready, blog
 
-Full Site Editing block theme for residential and commercial plumbing, drain cleaning, and water heater service contractors.
+Block theme for plumbing, drain cleaning, and water heater service contractors.
 
 == Description ==
 
-**Liberty Plumber** is a Full Site Editing (FSE) WordPress Block Theme crafted by [NextRankHQ](https://nextrankhq.com) for residential and commercial plumbing contractors, hydro-jetting drain specialists, tankless water heater installers, and whole-home repiping companies.
+Liberty Plumber is a block theme for plumbing contractors, drain cleaning companies, and water heater installers. Every section is built from core blocks, so you can edit all of it in the Site Editor.
 
-Built for **WordPress 6.8 – 7.2+** and **PHP 8.3+**, Liberty Plumber pairs a high-contrast industrial palette (Deep Liberty Navy, Safety Copper, Cool Slate Canvas, and Emergency Dispatch Red) with system font stacks, zero external telemetry, and conversion-focused plumbing patterns.
+* Patterns for a hero, services, a four-step service process, before and after projects, a tank and tankless water heater comparison, technicians, coupons, maintenance plans, testimonials, questions and answers, and contact details.
+* Full page layouts for a homepage, a services page, a contact page, and an emergency landing page.
+* Page templates: No Title, Full-Width Pattern Canvas, Blank Canvas, and Landing Page (Minimal Header).
+* Three color schemes: the default navy and copper, Warm Copper & Brass, and Commercial Industrial Steel.
+* System fonts only. The theme makes no external requests.
 
-### Key Highlights for Plumbing Contractors
-* **24/7 Dispatch & Upfront Pricing Architecture:** Sticky header with emergency dispatch strip, upfront written pricing callouts, and clear service hours tables.
-* **Interactive Before & After Project Slider:** Keyboard-, mouse-, and touch-accessible before/after comparison slider for whole-home copper repiping and condensing tankless water heater conversions.
-* **Tank vs. Tankless Comparison & Membership Plans:** Built-in comparison table for standard atmospheric tank vs. condensing tankless water heaters, printable dashed-border service coupons, and 3-tier annual home plumbing maintenance plans.
-* **3 Global Style Variations:** Switch effortlessly between *Liberty Navy & Copper* (Default), *Warm Copper & Brass*, and *Commercial Industrial Steel* inside the Site Editor.
-* **100% Local Privacy & Zero External Requests:** Uses native system typography and self-contained vector illustrations with zero external CDN calls.
-* **WCAG 2.2 AA Accessible:** Keyboard-navigable menus, native `<details>` FAQ accordions, visible focus rings, and `prefers-reduced-motion` support.
+All names, prices, hours, license numbers, and quotes in the patterns are placeholders. Replace them with your own details before you publish.
 
 == Privacy ==
 
-Liberty Plumber does not collect, store, or transmit any personal data or telemetry. All typography and vector illustrations are bundled locally within the theme package, resulting in zero external HTTP requests to third-party servers.
+Liberty Plumber does not collect, store, or transmit personal data. Fonts come from the visitor's device, and all images are loaded from the theme folder.
 
 == Frequently Asked Questions ==
 
-= How do I load the full plumbing homepage layout? =
-1. Create and publish a new Page (for example, titled "Home").
-2. In the Page Settings sidebar, set the Template to **Full-Width Pattern Canvas** or **Page (No Title / Pattern Ready)**.
-3. Open the Block Inserter (`+`), browse the **Patterns** tab under **Liberty Plumber: Full Page Layouts**, and insert **Full Plumbing Contractor Homepage Layout** (or simply activate the theme—`templates/front-page.html` renders the full homepage layout automatically).
+= How do I set up the homepage? =
 
-= Does Liberty Plumber require any paid page builders? =
-No. Every section, service card, comparison table, coupon, and FAQ accordion is built with native WordPress Core blocks (`theme.json` v3) so your site stays fast and easy to edit.
+1. Create a page and choose the "Page (No Title / Pattern Ready)" template.
+2. Open the block inserter, go to Patterns, and choose "Liberty Plumber: Full Page Layouts".
+3. Insert "Full Plumbing Contractor Homepage Layout", replace the placeholder text, and publish.
+4. Go to Settings > Reading and set the page as your homepage.
 
-== Resources ==
+= How do I change the menu, phone number, and hours? =
 
-All bundled SVG illustrations (`assets/images/plumber-hero.svg`, `assets/images/service-fleet.svg`, `assets/images/tech-1.svg`, `assets/images/tech-2.svg`, `assets/images/tech-3.svg`, `assets/images/case-1-before.svg`, `assets/images/case-1-after.svg`, `assets/images/case-2-before.svg`, `assets/images/case-2-after.svg`) and `screenshot.png` are original works created by NextRankHQ specifically for the Liberty Plumber theme and are released under CC0 1.0 Universal (Public Domain) and GPLv2 or later.
+Go to Appearance > Editor > Patterns and open the header or footer template part. Until you create a menu, the header lists your published pages.
+
+= Does the theme include a contact form? =
+
+No. The contact layout has space for your details. To add a form, use a form plugin and place its block on the page.
 
 == Changelog ==
 
 = 1.0.0 =
-* Initial release of Liberty Plumber for WordPress 6.8 – 7.2+ and PHP 8.3+.
+* Initial release.
 
 == Upgrade Notice ==
 
 = 1.0.0 =
-Initial release of the Liberty Plumber Full Site Editing block theme.
+Initial release.
+
+== Resources ==
+
+The images below were created by NextRankHQ (https://nextrankhq.com) for Liberty Plumber. License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+* assets/images/plumber-hero.svg
+* assets/images/service-fleet.svg
+* assets/images/tech-1.svg, assets/images/tech-2.svg, assets/images/tech-3.svg
+* assets/images/case-1-before.svg, assets/images/case-1-after.svg
+* assets/images/case-2-before.svg, assets/images/case-2-after.svg
+* screenshot.png shows the theme's homepage layout and uses only the images above.
 
 == Copyright ==
 

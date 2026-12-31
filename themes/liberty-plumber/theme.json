@@ -64,7 +64,7 @@
 				},
 				{
 					"name": "Hairline Border",
-					"slug": "border",
+					"slug": "hairline",
 					"color": "#CBD5E1"
 				}
 			]
@@ -247,7 +247,7 @@
 					"text": "var(--wp--preset--color--surface)"
 				},
 				"border": {
-					"radius": "999px"
+					"radius": "8px"
 				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--sans)",
@@ -294,9 +294,29 @@
 					"fontWeight": "600"
 				}
 			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--navy)"
+						},
+						"typography": {
+							"textDecoration": "none"
+						},
+						":hover": {
+							"color": {
+								"text": "var(--wp--preset--color--copper)"
+							},
+							"typography": {
+								"textDecoration": "underline"
+							}
+						}
+					}
+				}
+			},
 			"core/separator": {
 				"color": {
-					"text": "var(--wp--preset--color--border)"
+					"text": "var(--wp--preset--color--hairline)"
 				}
 			}
 		}
@@ -314,7 +334,7 @@
 		},
 		{
 			"name": "footer",
-			"title": "Plumbing Footer with Dispatch Hours & Service Areas",
+			"title": "Plumbing Footer with Hours & Social Links",
 			"area": "footer"
 		}
 	],
@@ -335,23 +355,8 @@
 			"postTypes": [ "page" ]
 		},
 		{
-			"name": "page-services",
-			"title": "Plumbing Services Directory Page",
-			"postTypes": [ "page" ]
-		},
-		{
-			"name": "page-water-heaters",
-			"title": "Water Heaters & Tankless Page",
-			"postTypes": [ "page" ]
-		},
-		{
-			"name": "page-contact",
-			"title": "Contact & Dispatch Scheduling Page",
-			"postTypes": [ "page" ]
-		},
-		{
-			"name": "page-emergency",
-			"title": "Emergency Plumbing Funnel (Minimal Header)",
+			"name": "landing-minimal-header",
+			"title": "Landing Page (Minimal Header)",
 			"postTypes": [ "page" ]
 		}
 	]

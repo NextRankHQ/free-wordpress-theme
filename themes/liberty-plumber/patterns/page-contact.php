@@ -18,8 +18,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"clamp(1.25rem, 4vw, 2.5rem)","right":"clamp(1.25rem, 4vw, 2.5rem)"},"margin":{"top":"0","bottom":"0"}},"border":{"bottom":{"color":"var:preset|color|border","width":"1px"}}},"backgroundColor":"linen","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-linen-background-color has-background" style="border-bottom-color:var(--wp--preset--color--border);border-bottom-width:1px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:clamp(1.25rem, 4vw, 2.5rem);padding-bottom:var(--wp--preset--spacing--70);padding-left:clamp(1.25rem, 4vw, 2.5rem)">
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"clamp(1.25rem, 4vw, 2.5rem)","right":"clamp(1.25rem, 4vw, 2.5rem)"},"margin":{"top":"0","bottom":"0"}},"border":{"bottom":{"color":"var:preset|color|hairline","width":"1px"}}},"backgroundColor":"linen","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-linen-background-color has-background" style="border-bottom-color:var(--wp--preset--color--hairline);border-bottom-width:1px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-right:clamp(1.25rem, 4vw, 2.5rem);padding-bottom:var(--wp--preset--spacing--70);padding-left:clamp(1.25rem, 4vw, 2.5rem)">
 	<!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"2.5rem","left":"3rem"}}}} -->
 	<div class="wp-block-columns alignwide are-vertically-aligned-center">
 		<!-- wp:column {"verticalAlignment":"center","width":"56%"} -->
@@ -43,7 +43,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<!-- /wp:button -->
 
 				<!-- wp:button {"textColor":"navy","className":"is-style-outline"} -->
-				<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-navy-color has-text-color wp-element-button" href="<?php echo esc_url( home_url( '/services/' ) ); ?>"><?php esc_html_e( 'Explore Plumbing Services', 'liberty-plumber' ); ?></a></div>
+				<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-navy-color has-text-color wp-element-button" href="#"><?php esc_html_e( 'Explore Plumbing Services', 'liberty-plumber' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->
@@ -52,8 +52,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column {"verticalAlignment":"center","width":"44%"} -->
 		<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:44%">
-			<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"20px"}}} -->
-			<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/service-fleet.svg' ); ?>" alt="<?php esc_attr_e( 'Licensed plumbing dispatch service truck ready for departure', 'liberty-plumber' ); ?>" style="border-radius:20px"/></figure>
+			<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"8px"}}} -->
+			<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/service-fleet.svg' ); ?>" alt="<?php esc_attr_e( 'Licensed plumbing dispatch service truck ready for departure', 'liberty-plumber' ); ?>" style="border-radius:8px"/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->
@@ -74,8 +74,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<p class="has-copper-color has-text-color has-xs-font-size"><strong><?php esc_html_e( 'DIRECT PHONE & EMERGENCY LINE', 'liberty-plumber' ); ?></strong></p>
 				<!-- /wp:paragraph -->
 
-				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0.5rem","bottom":"0.65rem"}}}} -->
-				<h3 class="wp-block-heading" style="margin-top:0.5rem;margin-bottom:0.65rem"><?php esc_html_e( '(000) 000-0000', 'liberty-plumber' ); ?></h3>
+				<!-- wp:heading {"style":{"spacing":{"margin":{"top":"0.5rem","bottom":"0.65rem"}}},"fontSize":"x-large"} -->
+				<h2 class="wp-block-heading has-x-large-font-size" style="margin-top:0.5rem;margin-bottom:0.65rem"><?php esc_html_e( '(000) 000-0000', 'liberty-plumber' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"textColor":"slate-muted","fontSize":"small"} -->
@@ -88,7 +88,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<li><?php esc_html_e( 'Live 24/7 emergency dispatch desk', 'liberty-plumber' ); ?></li>
 					<!-- /wp:list-item -->
 					<!-- wp:list-item -->
-					<li><?php esc_html_e( 'SMS technician tracking & arrival alerts', 'liberty-plumber' ); ?></li>
+					<li><?php esc_html_e( 'Text alerts before arrival', 'liberty-plumber' ); ?></li>
 					<!-- /wp:list-item -->
 				</ul>
 				<!-- /wp:list -->
@@ -105,8 +105,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<p class="has-copper-color has-text-color has-xs-font-size"><strong><?php esc_html_e( 'SHOP, WAREHOUSE & CREDENTIALS', 'liberty-plumber' ); ?></strong></p>
 				<!-- /wp:paragraph -->
 
-				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0.5rem","bottom":"0.65rem"}}}} -->
-				<h3 class="wp-block-heading" style="margin-top:0.5rem;margin-bottom:0.65rem"><?php esc_html_e( 'Main Dispatch Office', 'liberty-plumber' ); ?></h3>
+				<!-- wp:heading {"style":{"spacing":{"margin":{"top":"0.5rem","bottom":"0.65rem"}}},"fontSize":"x-large"} -->
+				<h2 class="wp-block-heading has-x-large-font-size" style="margin-top:0.5rem;margin-bottom:0.65rem"><?php esc_html_e( 'Main Dispatch Office', 'liberty-plumber' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"textColor":"slate-muted","fontSize":"small"} -->
@@ -119,7 +119,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<li><?php esc_html_e( 'State Master Plumber License #000000', 'liberty-plumber' ); ?></li>
 					<!-- /wp:list-item -->
 					<!-- wp:list-item -->
-					<li><?php esc_html_e( 'Fully Bonded & $2M General Liability Insured', 'liberty-plumber' ); ?></li>
+					<li><?php esc_html_e( 'Bonded and insured', 'liberty-plumber' ); ?></li>
 					<!-- /wp:list-item -->
 				</ul>
 				<!-- /wp:list -->
@@ -136,12 +136,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<p class="has-copper-color has-text-color has-xs-font-size"><strong><?php esc_html_e( 'SERVICE & DISPATCH HOURS', 'liberty-plumber' ); ?></strong></p>
 				<!-- /wp:paragraph -->
 
-				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0.5rem","bottom":"0.65rem"}}}} -->
-				<h3 class="wp-block-heading" style="margin-top:0.5rem;margin-bottom:0.65rem"><?php esc_html_e( 'Operating Schedule', 'liberty-plumber' ); ?></h3>
+				<!-- wp:heading {"style":{"spacing":{"margin":{"top":"0.5rem","bottom":"0.65rem"}}},"fontSize":"x-large"} -->
+				<h2 class="wp-block-heading has-x-large-font-size" style="margin-top:0.5rem;margin-bottom:0.65rem"><?php esc_html_e( 'Operating Schedule', 'liberty-plumber' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:table {"hasFixedLayout":true,"className":"libertyplumber-hours-block libertyplumber-hours-block--light"} -->
-				<figure class="wp-block-table libertyplumber-hours-block libertyplumber-hours-block--light"><table class="has-fixed-layout"><tbody><tr><td><?php esc_html_e( 'Monday – Friday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '7:00 AM – 8:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Saturday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '8:00 AM – 5:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Sunday & After-Hours', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '24/7 Emergency On-Call', 'liberty-plumber' ); ?></td></tr></tbody></table></figure>
+				<figure class="wp-block-table libertyplumber-hours-block libertyplumber-hours-block--light"><table class="has-fixed-layout"><tbody><tr><td><?php esc_html_e( 'Monday – Friday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '9:00 AM – 5:00 PM', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Saturday', 'liberty-plumber' ); ?></td><td><?php esc_html_e( 'By appointment', 'liberty-plumber' ); ?></td></tr><tr><td><?php esc_html_e( 'Sunday & After-Hours', 'liberty-plumber' ); ?></td><td><?php esc_html_e( '24/7 Emergency On-Call', 'liberty-plumber' ); ?></td></tr></tbody></table></figure>
 				<!-- /wp:table -->
 
 				<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0.85rem"}}},"textColor":"slate-muted","fontSize":"xs"} -->

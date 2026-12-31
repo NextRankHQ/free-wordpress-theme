@@ -46,8 +46,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="wp-block-column">
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.4rem","bottom":"1.75rem","left":"1.4rem","right":"1.4rem"}}},"className":"is-style-libertyplumber-card","layout":{"type":"constrained"}} -->
 			<div class="wp-block-group is-style-libertyplumber-card" style="padding-top:1.4rem;padding-right:1.4rem;padding-bottom:1.75rem;padding-left:1.4rem">
-				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"14px"}}} -->
-				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/tech-1.svg' ); ?>" alt="<?php esc_attr_e( 'Alex Morgan, Master Plumber', 'liberty-plumber' ); ?>" style="border-radius:14px"/></figure>
+				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"8px"}}} -->
+				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/tech-1.svg' ); ?>" alt="<?php esc_attr_e( 'Alex Morgan, Master Plumber', 'liberty-plumber' ); ?>" style="border-radius:8px"/></figure>
 				<!-- /wp:image -->
 
 				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"1.15rem","bottom":"0.25rem"}}}} -->
@@ -70,8 +70,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="wp-block-column">
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.4rem","bottom":"1.75rem","left":"1.4rem","right":"1.4rem"}}},"className":"is-style-libertyplumber-card","layout":{"type":"constrained"}} -->
 			<div class="wp-block-group is-style-libertyplumber-card" style="padding-top:1.4rem;padding-right:1.4rem;padding-bottom:1.75rem;padding-left:1.4rem">
-				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"14px"}}} -->
-				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/tech-2.svg' ); ?>" alt="<?php esc_attr_e( 'Jordan Taylor, Hydronic & Tankless Specialist', 'liberty-plumber' ); ?>" style="border-radius:14px"/></figure>
+				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"8px"}}} -->
+				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/tech-2.svg' ); ?>" alt="<?php esc_attr_e( 'Jordan Taylor, Hydronic & Tankless Specialist', 'liberty-plumber' ); ?>" style="border-radius:8px"/></figure>
 				<!-- /wp:image -->
 
 				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"1.15rem","bottom":"0.25rem"}}}} -->
@@ -94,8 +94,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="wp-block-column">
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.4rem","bottom":"1.75rem","left":"1.4rem","right":"1.4rem"}}},"className":"is-style-libertyplumber-card","layout":{"type":"constrained"}} -->
 			<div class="wp-block-group is-style-libertyplumber-card" style="padding-top:1.4rem;padding-right:1.4rem;padding-bottom:1.75rem;padding-left:1.4rem">
-				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"14px"}}} -->
-				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/tech-3.svg' ); ?>" alt="<?php esc_attr_e( 'Sam Rivera, Drain & Sewer Specialist', 'liberty-plumber' ); ?>" style="border-radius:14px"/></figure>
+				<!-- wp:image {"sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"8px"}}} -->
+				<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/tech-3.svg' ); ?>" alt="<?php esc_attr_e( 'Sam Rivera, Drain & Sewer Specialist', 'liberty-plumber' ); ?>" style="border-radius:8px"/></figure>
 				<!-- /wp:image -->
 
 				<!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"1.15rem","bottom":"0.25rem"}}}} -->

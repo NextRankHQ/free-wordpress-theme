@@ -37,8 +37,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<div class="wp-block-columns alignwide">
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"16px"}},"backgroundColor":"ivory","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-ivory-background-color has-background" style="border-radius:16px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"8px"}},"className":"libertyplumber-step","backgroundColor":"ivory","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group libertyplumber-step has-ivory-background-color has-background" style="border-radius:8px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
 				<!-- wp:paragraph {"textColor":"copper","fontSize":"xs"} -->
 				<p class="has-copper-color has-text-color has-xs-font-size"><strong><?php esc_html_e( 'STEP 01', 'liberty-plumber' ); ?></strong></p>
 				<!-- /wp:paragraph -->
@@ -55,8 +55,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"16px"}},"backgroundColor":"ivory","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-ivory-background-color has-background" style="border-radius:16px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"8px"}},"className":"libertyplumber-step","backgroundColor":"ivory","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group libertyplumber-step has-ivory-background-color has-background" style="border-radius:8px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
 				<!-- wp:paragraph {"textColor":"copper","fontSize":"xs"} -->
 				<p class="has-copper-color has-text-color has-xs-font-size"><strong><?php esc_html_e( 'STEP 02', 'liberty-plumber' ); ?></strong></p>
 				<!-- /wp:paragraph -->
@@ -73,8 +73,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"16px"}},"backgroundColor":"ivory","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-ivory-background-color has-background" style="border-radius:16px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"8px"}},"className":"libertyplumber-step","backgroundColor":"ivory","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group libertyplumber-step has-ivory-background-color has-background" style="border-radius:8px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
 				<!-- wp:paragraph {"textColor":"copper","fontSize":"xs"} -->
 				<p class="has-copper-color has-text-color has-xs-font-size"><strong><?php esc_html_e( 'STEP 03', 'liberty-plumber' ); ?></strong></p>
 				<!-- /wp:paragraph -->
@@ -91,8 +91,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"16px"}},"backgroundColor":"ivory","layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-ivory-background-color has-background" style="border-radius:16px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"1.6rem","bottom":"1.6rem","left":"1.5rem","right":"1.5rem"}},"border":{"radius":"8px"}},"className":"libertyplumber-step","backgroundColor":"ivory","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group libertyplumber-step has-ivory-background-color has-background" style="border-radius:8px;padding-top:1.6rem;padding-right:1.5rem;padding-bottom:1.6rem;padding-left:1.5rem">
 				<!-- wp:paragraph {"textColor":"copper","fontSize":"xs"} -->
 				<p class="has-copper-color has-text-color has-xs-font-size"><strong><?php esc_html_e( 'STEP 04', 'liberty-plumber' ); ?></strong></p>
 				<!-- /wp:paragraph -->
